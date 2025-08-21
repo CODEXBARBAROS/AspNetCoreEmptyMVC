@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MCV_New")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e127ce9b3c45ced7f7e451464ac2ba7f98bbf41c")]
 [assembly: System.Reflection.AssemblyProductAttribute("MCV_New")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MCV_New")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
